@@ -1,0 +1,14 @@
+name: AureliaEvents
+version: 1.0.0
+main: net.aurelia.events.AureliaEvents
+api-version: '1.21'
+folia-supported: true
+author: Aurelia
+commands:
+  etkinlik:
+    description: Aurelia etkinliklerini yönetir.
+    usage: /etkinlik
+permissions:
+  aureliaevents.admin:
+    description: Etkinlik yönetim komutları
+    default: op

@@ -1,0 +1,20 @@
+# AureliaEvents - Java 25 / Folia
+settings:
+  interval-minutes: 90
+  registration-seconds: 60
+  arena-radius: 8
+  platform-material: PACKED_ICE
+  stick-name: '&b&lSUMO SOPASI'
+  knockback-strength: 1.45
+  knockback-y: 0.28
+messages:
+  prefix: '&b&lAURELIA &8» &r'
+  registration: '&aSUMO etkinliği başladı! Katılmak için &e/etkinlik katıl&a yaz.'
+  not-enough: '&cEtkinlik için en az 2 oyuncu gerekli.'
+  joined: '&aSUMO etkinliğine katıldın!'
+  already-joined: '&cZaten etkinlik kuyruğundasın.'
+  eliminated: '&cElendin! Spawn''a gönderildin.'
+  winner: '&6{player} SUMO etkinliğini kazandı!'
+locations:
+  arena: null
+  spawn: null
